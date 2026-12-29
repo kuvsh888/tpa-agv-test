@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AGV-тележки для заводов и складов — производство в Санкт-Петербурге | ТПА</title>
+  <meta name="description" content="Автоматически управляемые тележки AGV грузоподъёмностью от 100 до 3 000 кг. Производство ООО «Технологии Промышленной Автоматизации», Санкт-Петербург, Колпино.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="./" aria-label="ТПА · AGV — на главную">ТПА<span class="logo__dot">·</span>AGV</a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#models">Модели</a></li>
+          <li><a class="nav__link" href="#calc">Схема и расчёт</a></li>
+          <li><a class="nav__link" href="#implementation">Внедрение</a></li>
+          <li><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+79110325659">+7 (911) 032-56-59</a>
+        <a class="btn btn--primary btn--sm header__cta" href="#contacts">Запросить ТКП</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav"><span></span></button>
+      </div>
+    </div>
+
+    <div class="mnav" id="mnav">
+      <div class="container">
+        <ul class="mnav__list">
+          <li><a href="#models">Модели</a></li>
+          <li><a href="#calc">Схема и расчёт</a></li>
+          <li><a href="#implementation">Внедрение</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <div class="mnav__foot">
+          <a class="mnav__phone" href="tel:+79110325659">+7 (911) 032-56-59</a>
+          <a class="btn btn--primary" href="#contacts">Запросить ТКП</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__top">
+          <div>
+            <span class="hero__eyebrow reveal" style="--i:0">ООО «Технологии Промышленной Автоматизации» · группа «3Д-Технологии.Ру» с 2007 года</span>
+            <h1 class="hero__title reveal" id="hero-title" style="--i:1">Автоматически управляемые тележки AGV для заводов и складов</h1>
+          </div>
+          <div>
+            <p class="hero__lead reveal" style="--i:2">Проектируем и собираем AGV в Санкт-Петербурге — на территории Ижорского завода в Колпино. Возят грузы от 100 до 3 000 кг по вашему маршруту без водителя.</p>
+            <div class="hero__actions reveal" style="--i:3">
+              <a class="btn btn--primary" href="#calc">Подобрать модель и расчёт <span class="btn__arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn--secondary" href="#models">Смотреть линейку</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero__media reveal" style="--i:4">
+          <img src="assets/hero-agv.jpg" width="1200" height="798"
+               alt="AGV производства ТПА: алюминиевая рама, грузовая площадка и сканер безопасности спереди"
+               fetchpriority="high" decoding="async">
+          <div class="hero__placeholder">Место под реальное фото производства</div>
+        </figure>
+        <div class="hero__caption reveal" style="--i:5">
+          <span>AGV собственного производства ТПА</span>
+          <span>Навигация: магнитная лента, провод в полу, инерциальная, лазерная</span>
+        </div>
+      </div>
+
+      <div class="facts">
+        <div class="container">
+          <ul class="facts__list">
+            <li class="facts__item reveal" style="--i:5">
+              <span class="facts__label">Производство в СПб</span>
+              <span class="facts__value">Ижорский завод, Колпино</span>
+            </li>
+            <li class="facts__item reveal" style="--i:6">
+              <span class="facts__label">Грузоподъёмность</span>
+              <span class="facts__value">100–3&nbsp;000 кг</span>
+            </li>
+            <li class="facts__item reveal" style="--i:7">
+              <span class="facts__label">Сроки окупаемости</span>
+              <span class="facts__value">от 1 года</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white models" id="models" aria-labelledby="models-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title reveal-scroll" id="models-title">Линейка AGV</h2>
+          <p class="section__lead reveal-scroll">Шесть базовых исполнений. Раму из алюминиевого профиля собираем под ваш груз, а батарею и тип навигации подбираем расчётом под ваш маршрут.</p>
+        </header>
+
+        <ol class="models__list">
+          <li class="model reveal-scroll">
+            <div class="model__media"><img src="assets/models/mini.jpg" width="1000" height="752" loading="lazy" decoding="async" alt="Мини AGV в жёлтом корпусе с кнопкой аварийной остановки"></div>
+            <div class="model__body">
+              <h3 class="model__title">Мини AGV</h3>
+              <p class="model__text">Компактная тележка для автоматической перевозки лёгких грузов между участками цеха и склада.</p>
+            </div>
+            <div class="model__meta">
+              <dl class="spec"><dt>Грузоподъёмность</dt><dd>до 100 кг</dd></dl>
+              <a class="link-arrow" href="#calc">Обсудить задачу <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <li class="model reveal-scroll">
+            <div class="model__media"><img src="assets/models/lowprofile.jpg" width="1000" height="680" loading="lazy" decoding="async" alt="Низкопрофильная AGV на раме из алюминиевого профиля, вид сбоку"></div>
+            <div class="model__body">
+              <h3 class="model__title">Низкопрофильная AGV</h3>
+              <p class="model__text">Проходит под стеллажами и грузовыми тележками, зацепляет тележку выдвижным штифтом и везёт по маршруту. Разворачивается на месте.</p>
+            </div>
+            <div class="model__meta">
+              <dl class="spec"><dt>Грузоподъёмность</dt><dd>по расчёту</dd></dl>
+              <a class="link-arrow" href="#calc">Обсудить задачу <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <li class="model reveal-scroll">
+            <div class="model__media"><img src="assets/models/robocar.jpg" width="565" height="429" loading="lazy" decoding="async" alt="Электрокар с блоком автоматического управления везёт катушку по цеху"></div>
+            <div class="model__body">
+              <h3 class="model__title">AGV для тяжёлых грузов</h3>
+              <p class="model__text">Электрокар с блоком автоматического управления ТПА вместо водителя. Возит тяжёлые грузы между цехами и по территории.</p>
+            </div>
+            <div class="model__meta">
+              <dl class="spec"><dt>Грузоподъёмность</dt><dd>до 3&nbsp;000 кг</dd></dl>
+              <a class="link-arrow" href="#calc">Обсудить задачу <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <li class="model reveal-scroll">
+            <div class="model__media"><img src="assets/models/tugger.jpg" width="1000" height="708" loading="lazy" decoding="async" alt="AGV-тягач буксирует цепочку тележек вдоль сборочной линии"></div>
+            <div class="model__body">
+              <h3 class="model__title">AGV-тягач</h3>
+              <p class="model__text">Буксирует цепочку тележек-прицепов по внутрицеховому маршруту, например к сборочной линии.</p>
+            </div>
+            <div class="model__meta">
+              <dl class="spec"><dt>Грузоподъёмность</dt><dd>по расчёту</dd></dl>
+              <a class="link-arrow" href="#calc">Обсудить задачу <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <li class="model reveal-scroll">
+            <div class="model__media">
+              <img src="assets/models/lift.jpg" width="1000" height="562" loading="lazy" decoding="async" alt="Визуализация AGV с интегрированным подъёмным устройством">
+              <span class="model__note">Визуализация</span>
+            </div>
+            <div class="model__body">
+              <h3 class="model__title">AGV с подъёмником</h3>
+              <p class="model__text">Интегрированное подъёмное устройство: тележка сама поднимает груз, перевозит и опускает его в точке назначения.</p>
+            </div>
+            <div class="model__meta">
+              <dl class="spec"><dt>Грузоподъёмность</dt><dd>по расчёту</dd></dl>
+              <a class="link-arrow" href="#calc">Обсудить задачу <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+
+          <li class="model reveal-scroll">
+            <div class="model__media"><img src="assets/models/pallet.jpg" width="848" height="670" loading="lazy" decoding="async" alt="Роботизированный паллетоперевозчик с рольгангом и паллетой коробок на складе"></div>
+            <div class="model__body">
+              <h3 class="model__title">Паллетоперевозчик</h3>
+              <p class="model__text">Перевозит стандартные паллеты на складе. Платформа с рольгангом для приёма и передачи паллеты.</p>
+            </div>
+            <div class="model__meta">
+              <dl class="spec"><dt>Грузоподъёмность</dt><dd>по расчёту</dd></dl>
+              <a class="link-arrow" href="#calc">Обсудить задачу <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+        </ol>
+
+        <div class="models__custom reveal-scroll">
+          <div>
+            <h3 class="model__title">AGV на базе вашей тележки</h3>
+            <p class="model__text">Нестандартная задача — автоматизируем тележку, которая уже работает у вас в цеху. Блок управления AGV поставляется и отдельно.</p>
+          </div>
+          <a class="btn btn--secondary" href="#calc">Описать задачу</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calc" id="calc" aria-labelledby="calc-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title reveal-scroll" id="calc-title">Схема и расчёт</h2>
+          <p class="section__lead reveal-scroll">Как AGV работает на производстве и за какой срок проект окупается на ваших цифрах.</p>
+        </header>
+
+        <div class="calc__grid">
+          <div class="scheme reveal-scroll">
+            <h3 class="calc__h">Принцип работы</h3>
+            <ol class="steps">
+              <li class="steps__item">
+                <span class="steps__num">1</span>
+                <div><h4 class="steps__title">Старт по событию</h4><p>Тележка начинает движение по запрограммированному событию: сигнал от оператора, станка или системы склада.</p></div>
+              </li>
+              <li class="steps__item">
+                <span class="steps__num">2</span>
+                <div><h4 class="steps__title">Движение по маршруту</h4><p>Следует по заданной траектории и выполняет заранее заданные действия: везёт, буксирует, поднимает, передаёт груз.</p></div>
+              </li>
+              <li class="steps__item">
+                <span class="steps__num">3</span>
+                <div><h4 class="steps__title">Контроль препятствий</h4><p>Следит за путём движения и реагирует на препятствия без участия человека.</p></div>
+              </li>
+            </ol>
+
+            <h3 class="calc__h calc__h--nav">Типы навигации</h3>
+            <ul class="navtypes">
+              <li>Провод, встроенный в пол</li>
+              <li>Магнитная лента на поверхности пола</li>
+              <li>Инерциальная</li>
+              <li>Лазерная</li>
+            </ul>
+          </div>
+
+          <form class="roi reveal-scroll" id="roi" novalidate>
+            <h3 class="calc__h">Оценка окупаемости</h3>
+            <p class="roi__hint">Введите свои цифры. Расчёт считается в браузере, данные никуда не отправляются.</p>
+
+            <div class="field">
+              <label for="roi-people">Сколько человеко-мест заменит AGV <small>(с учётом смен)</small></label>
+              <input id="roi-people" name="people" type="text" inputmode="numeric" value="2" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="roi-cost">Затраты на одного сотрудника в месяц, ₽ <small>(с налогами)</small></label>
+              <input id="roi-cost" name="cost" type="text" inputmode="numeric" value="90 000" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="roi-capex">Стоимость проекта, ₽ <small>(из ТКП или ваша оценка)</small></label>
+              <input id="roi-capex" name="capex" type="text" inputmode="numeric" value="3 000 000" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="roi-service">Обслуживание в год, ₽</label>
+              <input id="roi-service" name="service" type="text" inputmode="numeric" value="0" autocomplete="off">
+            </div>
+
+            <dl class="roi__result" aria-live="polite">
+              <div><dt>Экономия в месяц</dt><dd id="roi-saving">—</dd></div>
+              <div><dt>Срок окупаемости</dt><dd id="roi-payback">—</dd></div>
+            </dl>
+            <p class="roi__note" id="roi-note">Ориентировочная оценка на введённых данных, не коммерческое предложение. Точный расчёт делаем под ваш маршрут и груз.</p>
+            <a class="btn btn--primary roi__cta" href="#contacts">Запросить ТКП</a>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white impl" id="implementation" aria-labelledby="impl-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title reveal-scroll" id="impl-title">Внедрение</h2>
+          <p class="section__lead reveal-scroll">С 2007 года инженеры группы «3Д-Технологии.Ру» автоматизируют автомобильные заводы, сборочные производства и конвейерные линии. Из этого опыта выросла линейка AGV.</p>
+        </header>
+
+        <dl class="facts-table">
+          <div class="facts-table__row reveal-scroll">
+            <dt>Полный цикл в России</dt>
+            <dd>Разработка, производство и обслуживание AGV — на территории РФ. Компания находится в Санкт-Петербурге, в Колпино.</dd>
+          </div>
+          <div class="facts-table__row reveal-scroll">
+            <dt>Поддержка производителя</dt>
+            <dd>Круглосуточная техническая поддержка от самого производителя тележек.</dd>
+          </div>
+          <div class="facts-table__row reveal-scroll">
+            <dt>Партнёр</dt>
+            <dd>METRAROBOTICS.</dd>
+          </div>
+          <div class="facts-table__row reveal-scroll">
+            <dt>Где применяются</dt>
+            <dd>Склады и логистика — сбор и доставка грузов. Автомобилестроение — база для мобильной сборочной линии. Ответственные отрасли и опасные производства.</dd>
+          </div>
+          <div class="facts-table__row reveal-scroll">
+            <dt>Что это даёт</dt>
+            <dd>Оптимизация затрат на персонал, исключение ошибок из-за человеческого фактора, меньше физической нагрузки на операторов, минимальные издержки при переконфигурировании линии.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title reveal-scroll" id="contacts-title">Контакты</h2>
+          <p class="section__lead reveal-scroll">Опишите задачу — маршрут, груз, смены. Инженер вернётся с вопросами и расчётом ТКП.</p>
+        </header>
+
+        <div class="contacts__grid reveal-scroll">
+          <div class="contacts__main">
+            <a class="contacts__phone" href="tel:+79110325659">+7 (911) 032-56-59</a>
+            <a class="contacts__mail" href="mailto:info@tpa.spb.ru">info@tpa.spb.ru</a>
+            <a class="btn btn--primary contacts__cta" href="mailto:info@tpa.spb.ru?subject=Запрос%20ТКП%20на%20AGV&amp;body=Задача%20и%20маршрут:%0D%0AГруз%20и%20вес:%0D%0AКоличество%20смен:%0D%0AКомпания%20и%20контактное%20лицо:">Запросить ТКП <span class="btn__arrow" aria-hidden="true">→</span></a>
+            <p class="contacts__note">Кнопка откроет письмо в вашей почтовой программе. Сайт не собирает и не хранит ваши данные.</p>
+          </div>
+          <dl class="contacts__details">
+            <div><dt>Организация</dt><dd>ООО «Технологии Промышленной Автоматизации»</dd></div>
+            <div><dt>Юридический и почтовый адрес</dt><dd>196650, г. Санкт-Петербург, г. Колпино, тер. Ижорский завод, д. 4, литера БЧ, помещ. 1-Н, помещ. 205</dd></div>
+            <div><dt>Тел./факс</dt><dd>+7 (911) 032-56-59</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2007–<span id="year">2026</span> ООО «Технологии Промышленной Автоматизации» · дочерняя компания «3Д-Технологии.Ру»</p>
+      <nav class="footer__links" aria-label="Документы">
+        <a href="privacy.html">Политика обработки персональных данных</a>
+        <a href="cookies.html">Политика использования файлов cookie</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
